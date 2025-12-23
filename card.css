@@ -1,0 +1,65 @@
+:root {
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --accent: #38bdf8;
+}
+
+body {
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Inter', system-ui, sans-serif;
+    perspective: 1000px; /* Required for 3D effects */
+}
+
+.card {
+    background: var(--card-bg);
+    width: 320px;
+    padding: 2rem;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    transition: transform 0.1s ease-out; /* Smooth follow */
+    transform-style: preserve-3d;
+}
+
+.card-content {
+    transform: translateZ(50px); /* Makes content "pop" out of the card */
+}
+
+.badge {
+    background: var(--accent);
+    color: #000;
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+h2 { margin: 0 0 10px 0; font-size: 1.8rem; }
+
+p { color: #94a3b8; line-height: 1.5; font-size: 0.95rem; }
+
+.action-btn {
+    margin-top: 1.5rem;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: white;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.action-btn:hover {
+    background: var(--accent);
+    color: white;
+}
